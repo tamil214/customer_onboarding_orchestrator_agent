@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "id": "chat-001",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": { "message": "What is the onboarding checklist?" },
+      "expect": { "keywords": ["checklist", "onboarding", "account"] },
+      "mock": "The onboarding checklist covers account setup, security review, training, and handoff; each step must be completed and evidenced."
+    },
+    {
+      "id": "chat-002",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": { "message": "How is the customer handed off to success?" },
+      "expect": { "keywords": ["handoff", "success", "customer"] },
+      "mock": "The customer is handed off to success after the checklist is complete; the handoff includes account notes, open risks, and a success plan."
+    },
+    {
+      "id": "chat-003",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": { "message": "What training is required during onboarding?" },
+      "expect": { "keywords": ["training", "onboarding", "required"] },
+      "mock": "Required onboarding training includes product walkthroughs, admin setup, and security best practices; completion is tracked before handoff."
+    }
+  ]
+}

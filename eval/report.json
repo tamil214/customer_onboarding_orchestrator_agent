@@ -1,0 +1,368 @@
+{
+  "versions": {
+    "v1": {
+      "mean_context_precision": 0.1923,
+      "mean_context_recall": 0.7692,
+      "mean_answer_relevance": 0.8846,
+      "mean_faithfulness": 0.8077,
+      "grounded_rate": 0.8462,
+      "cases": [
+        {
+          "id": "ev-001",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-PWD",
+            "DOC-API",
+            "DOC-BILL",
+            "DOC-ONB-HANDOFF"
+          ]
+        },
+        {
+          "id": "ev-002",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-VPN",
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-CHECKLIST",
+            "DOC-NET"
+          ]
+        },
+        {
+          "id": "ev-003",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-API",
+            "DOC-HR",
+            "DOC-ONB-HANDOFF",
+            "DOC-VPN"
+          ]
+        },
+        {
+          "id": "ev-004",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-BILL",
+            "DOC-HR",
+            "DOC-VPN",
+            "DOC-API"
+          ]
+        },
+        {
+          "id": "ev-005",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-HR",
+            "DOC-VPN",
+            "DOC-PWD",
+            "DOC-ONB-HANDOFF"
+          ]
+        },
+        {
+          "id": "ev-006",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 0.5,
+          "faithfulness": 0.5,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-NET",
+            "DOC-ONB-TRAINING",
+            "DOC-API",
+            "DOC-PWD"
+          ]
+        },
+        {
+          "id": "ev-007",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
+        },
+        {
+          "id": "ev-008",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 0.0,
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
+        },
+        {
+          "id": "ev-009",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-ONB-CHECKLIST",
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-RISK",
+            "DOC-ONB-HANDOFF"
+          ]
+        },
+        {
+          "id": "ev-010",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-ONB-HANDOFF",
+            "DOC-ONB-CHECKLIST",
+            "DOC-API",
+            "DOC-VPN"
+          ]
+        },
+        {
+          "id": "ev-011",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-RISK",
+            "DOC-VPN",
+            "DOC-ONB-CHECKLIST"
+          ]
+        },
+        {
+          "id": "ev-012",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-ONB-RISK",
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-CHECKLIST",
+            "DOC-ONB-HANDOFF"
+          ]
+        },
+        {
+          "id": "ev-013",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-ONB-CHECKLIST",
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-HANDOFF",
+            "DOC-VPN"
+          ]
+        }
+      ]
+    },
+    "v2": {
+      "mean_context_precision": 0.2244,
+      "mean_context_recall": 0.7692,
+      "mean_answer_relevance": 0.8462,
+      "mean_faithfulness": 0.7692,
+      "grounded_rate": 0.8462,
+      "cases": [
+        {
+          "id": "ev-001",
+          "context_precision": 0.3333,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-PWD",
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-CHECKLIST"
+          ]
+        },
+        {
+          "id": "ev-002",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-VPN",
+            "DOC-API",
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-CHECKLIST"
+          ]
+        },
+        {
+          "id": "ev-003",
+          "context_precision": 0.3333,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-API",
+            "DOC-HR",
+            "DOC-ONB-HANDOFF"
+          ]
+        },
+        {
+          "id": "ev-004",
+          "context_precision": 0.5,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-BILL",
+            "DOC-HR"
+          ]
+        },
+        {
+          "id": "ev-005",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-HR",
+            "DOC-PWD",
+            "DOC-ONB-RISK",
+            "DOC-VPN"
+          ]
+        },
+        {
+          "id": "ev-006",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 0.5,
+          "faithfulness": 0.5,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-NET",
+            "DOC-PWD",
+            "DOC-ONB-TRAINING",
+            "DOC-API"
+          ]
+        },
+        {
+          "id": "ev-007",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
+        },
+        {
+          "id": "ev-008",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 0.0,
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
+        },
+        {
+          "id": "ev-009",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-ONB-CHECKLIST",
+            "DOC-ONB-HANDOFF",
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-RISK"
+          ]
+        },
+        {
+          "id": "ev-010",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-ONB-HANDOFF",
+            "DOC-ONB-CHECKLIST",
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-RISK"
+          ]
+        },
+        {
+          "id": "ev-011",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-ONB-CHECKLIST",
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-HANDOFF",
+            "DOC-ONB-RISK"
+          ]
+        },
+        {
+          "id": "ev-012",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 0.5,
+          "faithfulness": 0.5,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-ONB-HANDOFF",
+            "DOC-ONB-CHECKLIST",
+            "DOC-ONB-RISK",
+            "DOC-ONB-TRAINING"
+          ]
+        },
+        {
+          "id": "ev-013",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-ONB-CHECKLIST",
+            "DOC-ONB-HANDOFF",
+            "DOC-ONB-TRAINING",
+            "DOC-ONB-RISK"
+          ]
+        }
+      ]
+    }
+  },
+  "lift_v2_over_v1": {
+    "context_precision": 0.0321,
+    "context_recall": 0.0,
+    "answer_relevance": -0.0385,
+    "faithfulness": -0.0385
+  }
+}

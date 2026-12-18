@@ -1,0 +1,16 @@
+# Customer Onboarding — one-command full-stack deploy.
+# A single service builds the React client and serves it with the FastAPI
+# back end, so `docker compose up` is the whole deployment.
+services:
+  onboarding:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional overrides — copy .env.example values here or use env_file.
+      ONBOARDING_LLM_PROVIDER: ${ONBOARDING_LLM_PROVIDER:-openai-compatible}
+      ONBOARDING_LLM_BASE_URL: ${ONBOARDING_LLM_BASE_URL:-}
+      ONBOARDING_LLM_API_KEY: ${ONBOARDING_LLM_API_KEY:-}
+      ONBOARDING_LLM_MODEL: ${ONBOARDING_LLM_MODEL:-gpt-4o-mini}
+      ONBOARDING_CORS_ORIGINS: ${ONBOARDING_CORS_ORIGINS:-http://localhost:8000}
+    restart: unless-stopped

@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "id": "ts-001",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "ONB-101",
+        "title": "New customer onboarding checklist",
+        "requester": "csm@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "The onboarding checklist covers account setup, security review, training, and handoff. Each step must be completed and evidenced before the customer is marked live."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "onboarding",
+        "entities": ["checklist", "account"],
+        "summary_keywords": ["checklist", "account"]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"onboarding\", \"entities\": [\"checklist\", \"account\", \"handoff\"], \"summary\": \"The onboarding checklist covers account setup, security review, training, and handoff before go-live.\"}"
+    },
+    {
+      "id": "ts-002",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "ONB-102",
+        "title": "Customer success handoff",
+        "requester": "success@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "Handoff to customer success happens after the checklist is complete. The handoff includes account notes, open risks, and a success plan."
+      },
+      "expect": {
+        "severity": "high",
+        "category": "handoff",
+        "entities": ["handoff", "success"],
+        "summary_keywords": ["handoff", "success"]
+      },
+      "mock": "{\"severity\": \"high\", \"category\": \"handoff\", \"entities\": [\"handoff\", \"success\", \"risks\"], \"summary\": \"The customer success handoff occurs after checklist completion and includes account notes, risks, and a success plan.\"}"
+    },
+    {
+      "id": "ts-003",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "ONB-103",
+        "title": "Onboarding risks review",
+        "requester": "risk@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "Common onboarding risks include missing stakeholders, delayed access provisioning, unclear requirements, and incomplete training. Risks must be logged and mitigated."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "onboarding",
+        "entities": ["risk", "stakeholders"],
+        "summary_keywords": ["risk", "stakeholders"]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"onboarding\", \"entities\": [\"risk\", \"stakeholders\", \"training\"], \"summary\": \"Onboarding risks include missing stakeholders, delayed access, unclear requirements, and incomplete training.\"}"
+    }
+  ]
+}
