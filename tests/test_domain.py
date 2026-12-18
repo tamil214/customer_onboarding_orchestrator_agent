@@ -1,7 +1,7 @@
 """Tests for the CB-06 onboarding domain report."""
 
 from onboarding.domain import build_report
-from onboarding.models import Corpus, Document, Ticket
+from onboarding.models import Corpus, Document, Ticket, TicketPriority
 
 
 def test_build_report_creates_onboarding_report() -> None:
@@ -25,7 +25,7 @@ def test_build_report_creates_onboarding_report() -> None:
                 id="T2",
                 title="Missing sponsor risk",
                 requester="csm@x.com",
-                priority="high",
+                priority=TicketPriority.HIGH,
                 description="stakeholder risk",
             ),
             Ticket(
