@@ -6,20 +6,26 @@
       "prompt_version": "1.0.0",
       "task": "ticket_summary",
       "input": {
-        "id": "ONB-101",
+        "id": "REC-001",
         "title": "New customer onboarding checklist",
         "requester": "csm@example.com",
         "priority": "high",
         "status": "open",
-        "description": "The onboarding checklist covers account setup, security review, training, and handoff. Each step must be completed and evidenced before the customer is marked live."
+        "description": "Complete onboarding checklist for new customer before go-live."
       },
       "expect": {
-        "severity": "medium",
+        "severity": "high",
         "category": "onboarding",
-        "entities": ["checklist", "account"],
-        "summary_keywords": ["checklist", "account"]
+        "entities": [
+          "checklist",
+          "customer"
+        ],
+        "summary_keywords": [
+          "checklist",
+          "onboarding"
+        ]
       },
-      "mock": "{\"severity\": \"medium\", \"category\": \"onboarding\", \"entities\": [\"checklist\", \"account\", \"handoff\"], \"summary\": \"The onboarding checklist covers account setup, security review, training, and handoff before go-live.\"}"
+      "mock": "{\"severity\": \"high\", \"category\": \"onboarding\", \"entities\": [\"checklist\", \"customer\", \"domain\"], \"summary\": \"New customer onboarding checklist: checklist; onboarding.\"}"
     },
     {
       "id": "ts-002",
@@ -27,20 +33,26 @@
       "prompt_version": "1.0.0",
       "task": "ticket_summary",
       "input": {
-        "id": "ONB-102",
-        "title": "Customer success handoff",
-        "requester": "success@example.com",
-        "priority": "high",
+        "id": "REC-002",
+        "title": "Handoff to customer success",
+        "requester": "csm@example.com",
+        "priority": "medium",
         "status": "open",
-        "description": "Handoff to customer success happens after the checklist is complete. The handoff includes account notes, open risks, and a success plan."
+        "description": "Prepare handoff package for customer success team."
       },
       "expect": {
-        "severity": "high",
+        "severity": "medium",
         "category": "handoff",
-        "entities": ["handoff", "success"],
-        "summary_keywords": ["handoff", "success"]
+        "entities": [
+          "handoff",
+          "success"
+        ],
+        "summary_keywords": [
+          "handoff",
+          "success"
+        ]
       },
-      "mock": "{\"severity\": \"high\", \"category\": \"handoff\", \"entities\": [\"handoff\", \"success\", \"risks\"], \"summary\": \"The customer success handoff occurs after checklist completion and includes account notes, risks, and a success plan.\"}"
+      "mock": "{\"severity\": \"medium\", \"category\": \"handoff\", \"entities\": [\"handoff\", \"success\", \"domain\"], \"summary\": \"Handoff to customer success: handoff; success.\"}"
     },
     {
       "id": "ts-003",
@@ -48,20 +60,215 @@
       "prompt_version": "1.0.0",
       "task": "ticket_summary",
       "input": {
-        "id": "ONB-103",
-        "title": "Onboarding risks review",
-        "requester": "risk@example.com",
+        "id": "REC-003",
+        "title": "Training completion tracking",
+        "requester": "enablement@example.com",
         "priority": "medium",
         "status": "open",
-        "description": "Common onboarding risks include missing stakeholders, delayed access provisioning, unclear requirements, and incomplete training. Risks must be logged and mitigated."
+        "description": "Track admin training completion before handoff."
       },
       "expect": {
         "severity": "medium",
-        "category": "onboarding",
-        "entities": ["risk", "stakeholders"],
-        "summary_keywords": ["risk", "stakeholders"]
+        "category": "training",
+        "entities": [
+          "training",
+          "completion"
+        ],
+        "summary_keywords": [
+          "training",
+          "completion"
+        ]
       },
-      "mock": "{\"severity\": \"medium\", \"category\": \"onboarding\", \"entities\": [\"risk\", \"stakeholders\", \"training\"], \"summary\": \"Onboarding risks include missing stakeholders, delayed access, unclear requirements, and incomplete training.\"}"
+      "mock": "{\"severity\": \"medium\", \"category\": \"training\", \"entities\": [\"training\", \"completion\", \"domain\"], \"summary\": \"Training completion tracking: training; completion.\"}"
+    },
+    {
+      "id": "ts-004",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-004",
+        "title": "Onboarding risk: missing sponsor",
+        "requester": "csm@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "Customer lacks executive sponsor; escalation needed."
+      },
+      "expect": {
+        "severity": "high",
+        "category": "risk",
+        "entities": [
+          "sponsor",
+          "risk"
+        ],
+        "summary_keywords": [
+          "risk",
+          "sponsor"
+        ]
+      },
+      "mock": "{\"severity\": \"high\", \"category\": \"risk\", \"entities\": [\"sponsor\", \"risk\", \"domain\"], \"summary\": \"Onboarding risk: missing sponsor: risk; sponsor.\"}"
+    },
+    {
+      "id": "ts-005",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-005",
+        "title": "Account setup for enterprise tenant",
+        "requester": "ops@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "Provision enterprise tenant, SSO, and billing."
+      },
+      "expect": {
+        "severity": "high",
+        "category": "setup",
+        "entities": [
+          "tenant",
+          "sso"
+        ],
+        "summary_keywords": [
+          "setup",
+          "tenant"
+        ]
+      },
+      "mock": "{\"severity\": \"high\", \"category\": \"setup\", \"entities\": [\"tenant\", \"sso\", \"domain\"], \"summary\": \"Account setup for enterprise tenant: setup; tenant.\"}"
+    },
+    {
+      "id": "ts-006",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-006",
+        "title": "Success plan milestones",
+        "requester": "csm@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "Define 30/60/90-day success milestones."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "success",
+        "entities": [
+          "success",
+          "milestones"
+        ],
+        "summary_keywords": [
+          "success",
+          "milestones"
+        ]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"success\", \"entities\": [\"success\", \"milestones\", \"domain\"], \"summary\": \"Success plan milestones: success; milestones.\"}"
+    },
+    {
+      "id": "ts-007",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-007",
+        "title": "Stakeholder alignment workshop",
+        "requester": "csm@example.com",
+        "priority": "low",
+        "status": "open",
+        "description": "Schedule alignment workshop with customer stakeholders."
+      },
+      "expect": {
+        "severity": "low",
+        "category": "stakeholders",
+        "entities": [
+          "stakeholders",
+          "workshop"
+        ],
+        "summary_keywords": [
+          "stakeholders",
+          "alignment"
+        ]
+      },
+      "mock": "{\"severity\": \"low\", \"category\": \"stakeholders\", \"entities\": [\"stakeholders\", \"workshop\", \"domain\"], \"summary\": \"Stakeholder alignment workshop: stakeholders; alignment.\"}"
+    },
+    {
+      "id": "ts-008",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-008",
+        "title": "Go-live date confirmation",
+        "requester": "pm@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "Confirm go-live date after checklist completion."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "go-live",
+        "entities": [
+          "go-live",
+          "date"
+        ],
+        "summary_keywords": [
+          "go-live",
+          "date"
+        ]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"go-live\", \"entities\": [\"go-live\", \"date\", \"domain\"], \"summary\": \"Go-live date confirmation: go-live; date.\"}"
+    },
+    {
+      "id": "ts-009",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-009",
+        "title": "Approval gate for provisioning",
+        "requester": "ops@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "Provisioning requires manager approval before execution."
+      },
+      "expect": {
+        "severity": "high",
+        "category": "approval",
+        "entities": [
+          "approval",
+          "provisioning"
+        ],
+        "summary_keywords": [
+          "approval",
+          "gate"
+        ]
+      },
+      "mock": "{\"severity\": \"high\", \"category\": \"approval\", \"entities\": [\"approval\", \"provisioning\", \"domain\"], \"summary\": \"Approval gate for provisioning: approval; gate.\"}"
+    },
+    {
+      "id": "ts-010",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-010",
+        "title": "Audit trail for onboarding actions",
+        "requester": "compliance@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "Ensure all onboarding actions are logged for audit."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "audit",
+        "entities": [
+          "audit",
+          "trail"
+        ],
+        "summary_keywords": [
+          "audit",
+          "trail"
+        ]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"audit\", \"entities\": [\"audit\", \"trail\", \"domain\"], \"summary\": \"Audit trail for onboarding actions: audit; trail.\"}"
     }
   ]
 }

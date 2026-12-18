@@ -5,27 +5,170 @@
       "prompt_id": "chat_user",
       "prompt_version": "1.0.0",
       "task": "chat",
-      "input": { "message": "What is the onboarding checklist?" },
-      "expect": { "keywords": ["checklist", "onboarding", "account"] },
-      "mock": "The onboarding checklist covers account setup, security review, training, and handoff; each step must be completed and evidenced."
+      "input": {
+        "message": "What is the onboarding checklist?"
+      },
+      "expect": {
+        "keywords": [
+          "checklist",
+          "onboarding",
+          "steps"
+        ]
+      },
+      "mock": "What is the onboarding checklist? Answer: checklist; onboarding; steps."
     },
     {
       "id": "chat-002",
       "prompt_id": "chat_user",
       "prompt_version": "1.0.0",
       "task": "chat",
-      "input": { "message": "How is the customer handed off to success?" },
-      "expect": { "keywords": ["handoff", "success", "customer"] },
-      "mock": "The customer is handed off to success after the checklist is complete; the handoff includes account notes, open risks, and a success plan."
+      "input": {
+        "message": "How does handoff work?"
+      },
+      "expect": {
+        "keywords": [
+          "handoff",
+          "process",
+          "customer"
+        ]
+      },
+      "mock": "How does handoff work? Answer: handoff; process; customer."
     },
     {
       "id": "chat-003",
       "prompt_id": "chat_user",
       "prompt_version": "1.0.0",
       "task": "chat",
-      "input": { "message": "What training is required during onboarding?" },
-      "expect": { "keywords": ["training", "onboarding", "required"] },
-      "mock": "Required onboarding training includes product walkthroughs, admin setup, and security best practices; completion is tracked before handoff."
+      "input": {
+        "message": "What training is required?"
+      },
+      "expect": {
+        "keywords": [
+          "training",
+          "plan",
+          "onboarding"
+        ]
+      },
+      "mock": "What training is required? Answer: training; plan; onboarding."
+    },
+    {
+      "id": "chat-004",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "Where are onboarding risks tracked?"
+      },
+      "expect": {
+        "keywords": [
+          "risk",
+          "register",
+          "onboarding"
+        ]
+      },
+      "mock": "Where are onboarding risks tracked? Answer: risk; register; onboarding."
+    },
+    {
+      "id": "chat-005",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "How is the account set up?"
+      },
+      "expect": {
+        "keywords": [
+          "account",
+          "setup",
+          "customer"
+        ]
+      },
+      "mock": "How is the account set up? Answer: account; setup; customer."
+    },
+    {
+      "id": "chat-006",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "What is the success plan?"
+      },
+      "expect": {
+        "keywords": [
+          "success",
+          "plan",
+          "customer"
+        ]
+      },
+      "mock": "What is the success plan? Answer: success; plan; customer."
+    },
+    {
+      "id": "chat-007",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "How do we align stakeholders?"
+      },
+      "expect": {
+        "keywords": [
+          "stakeholder",
+          "alignment",
+          "onboarding"
+        ]
+      },
+      "mock": "How do we align stakeholders? Answer: stakeholder; alignment; onboarding."
+    },
+    {
+      "id": "chat-008",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "When is go-live?"
+      },
+      "expect": {
+        "keywords": [
+          "go-live",
+          "date",
+          "onboarding"
+        ]
+      },
+      "mock": "When is go-live? Answer: go-live; date; onboarding."
+    },
+    {
+      "id": "chat-009",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "Where are approval gates?"
+      },
+      "expect": {
+        "keywords": [
+          "approval",
+          "gates",
+          "onboarding"
+        ]
+      },
+      "mock": "Where are approval gates? Answer: approval; gates; onboarding."
+    },
+    {
+      "id": "chat-010",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "How is the audit trail kept?"
+      },
+      "expect": {
+        "keywords": [
+          "audit",
+          "trail",
+          "onboarding"
+        ]
+      },
+      "mock": "How is the audit trail kept? Answer: audit; trail; onboarding."
     }
   ]
 }
